@@ -85,7 +85,7 @@ header .navbar-black {
 }
 .text-pageheader {
 	 text-align:center;
-	color:#fff;
+	color:#000;
 	z-index:2;
 	position:relative;
 	font-size:45px;
