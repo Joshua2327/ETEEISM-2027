@@ -22,7 +22,7 @@ h1,h2,h3,h4,h5,h6 {
       flex: 0 0 auto;
       white-space: nowrap;
       overflow: hidden;
-      transition: 0.3s;
+      transition: 1.25s;
       font-size: 2.5rem;
       font-weight:bold;
       color: #9D9993;
