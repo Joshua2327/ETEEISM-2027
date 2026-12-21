@@ -35,8 +35,9 @@ h1,h2,h3,h4,h5,h6 {
     cursor: pointer;
   }
   .flow-wrap {
-    animation: textLoop 10s linear infinite;
-    padding-right: 1.4881vw;
+    animation: textLoop 20s linear infinite;
+    padding-left: 2000px;
+    padding-right: -2000px;
   }
   @keyframes textLoop {
     0% {
