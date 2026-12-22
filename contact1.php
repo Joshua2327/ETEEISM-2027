@@ -30,13 +30,13 @@ $comment = field($input, 'comment');
 // Server-side validation
 $errors = [];
 if ($name === '') {
-    $errors[] = 'Please enter your name.';
+    $errors[] = 'Your Name';
 }
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    $errors[] = 'Please enter a valid email address.';
+    $errors[] = 'Your E-mail Address.';
 }
 if ($comment === '') {
-    $errors[] = 'Please enter your message.';
+    $errors[] = 'Type your Message';
 }
 
 if ($errors) {
