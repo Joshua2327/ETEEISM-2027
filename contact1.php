@@ -1,8 +1,8 @@
 <?php
 
 // ===== CHANGE THESE TWO =====
-$to   = 'your-email@example.com';   // where messages should arrive
-$from = 'no-reply@yourdomain.com';  // an address on your website's own domain
+$to   = 'joeljoshua2327@gmail.com';   // where messages should arrive
+$from = 'https://joshua2327.github.io/ETEEISM-2027/contact.html';  // an address on your website's own domain
 // ============================
 
 header('Content-Type: text/html; charset=UTF-8');
