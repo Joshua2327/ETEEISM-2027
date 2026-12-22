@@ -69,3 +69,4 @@ if ($isPost) {
 } else {
     echo $result ? '1' : '0'; // 1 = success, 0 = failed (read by the AJAX script)
 }
+?>
