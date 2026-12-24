@@ -8,7 +8,7 @@ $from = $email;  // an address on your website's own domain
 header('Content-Type: text/html; charset=UTF-8');
 
 // The AJAX script uses GET; a normal form submit (no JavaScript) uses POST
-$isPost = ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST';
+$isPost = ($_SERVER[''] ?? '') === 'POST';
 $input  = $isPost ? $_POST : $_GET;
 
 // Read a field safely (handles missing values and arrays)
