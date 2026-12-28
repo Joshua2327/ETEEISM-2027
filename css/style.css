@@ -103,9 +103,9 @@ header .navbar-black {
     }
   }
 .item.header {
-	background-image:url(../images/Shipimages.png);
+	background-image:url(../images/Shipimages1.png);
 	background-repeat:no-repeat;
-	background-position:20% Center;
+	background-position:10% Center;
 	background-size:cover;
 	background-attachment:no-repeat;
 	background-color:rgba(0,0,0,0);
