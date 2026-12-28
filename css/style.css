@@ -61,7 +61,7 @@ a:hover {
 .navbar-lg .navbar-brand {
 	line-height:1;
 	padding-top:20px;
-	padding-bottom:26px;
+	/*--padding-bottom:26px;--*/
 	font-size:30px;
 }
 .navbar-toggle:before {
@@ -82,8 +82,8 @@ header .navbar-white a {
 .padding-bottom-40 {
 	padding-bottom:40px !important;
 }
-header .navbar-black {
-	background:#000;
+header .navbar-Light Steel {
+	background:#f8f9fa;
 	box-shadow:0px 3px 2px 0px rgba(50,50,50,0.1);
 }
 .fade-slide {
