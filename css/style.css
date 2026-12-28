@@ -86,8 +86,8 @@ a:hover {
  .download-btn {
       text-align: center;
 	  padding: 15px 20px;
-      background-color: #007bff;
-	  padding-left: 50px;
+      background-color: #FFF;
+	  margin-center:50px;
       color: white;
       text-decoration: none;
       border-radius: 5px;
