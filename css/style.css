@@ -128,8 +128,8 @@ header .navbar-Light Steel {
 	font-family:Dosis;
 }
 .text-pageheader {
-	 text-align:center;
-	color:#000;
+	text-align:center;
+	color:#ffd60a;
 	z-index:2;
 	position:relative;
 	font-size:45px;
@@ -142,6 +142,7 @@ header .navbar-Light Steel {
 }
 .subtext-image {
 	text-transform:none;
+	color:#f8edeb;
 	font-weight:100 !Important;
 }
 .toparea {
