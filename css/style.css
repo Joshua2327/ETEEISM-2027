@@ -1,12 +1,8 @@
-/*
-Scorilo 1.0.1 - HTML Template by WowThemes.net
-Visit: https://www.wowthemes.net
-================================================== */
 body {
 	font-family:Roboto;
 	font-weight:300;
 	font-size:16px;
-	color:#777;
+	color:#ffff;
 	line-height:1.7;
 }
 h1,h2,h3,h4,h5,h6 {
@@ -109,9 +105,9 @@ header .navbar-black {
 .item.header {
 	background-image:url(../images/Shipimages.png);
 	background-repeat:no-repeat;
-	background-position:0% Center;
+	background-position:20% Center;
 	background-size:cover;
-	background-attachment:scroll;
+	background-attachment:no-repeat;
 	background-color:rgba(0,0,0,0);
 }
 .navbar-nav,.navbar>.container .navbar-brand {
