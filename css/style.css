@@ -277,7 +277,8 @@ a.homebrowseitems:hover {
 .ffbox {
     display: flex;
     width: 100%;
-    max-width: 800px;
+    max-width: -700px;
+    margin-right: 0px;
     background-color: #fff;
     border: 3px solid #e4e4e9;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -286,16 +287,17 @@ a.homebrowseitems:hover {
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-	margin: 0;
+  	margin: 0;
 }
 
 .ffbox1 {
     flex: 1;
     padding: 20px;
+    margin-right: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 	align-items: center;
     justify-content: center;
-	margin: 0;
+	  
 }
 
 .ffbox1 label {
@@ -312,7 +314,7 @@ a.homebrowseitems:hover {
 }
 
 .ffbox1 label {
-    margin-right: 20px;
+    margin-right: 50px;
 }
 
 .map-div {
@@ -323,7 +325,7 @@ a.homebrowseitems:hover {
 
 .map-div iframe {
     border: 0;
-    padding: 60px;
+    padding: 2px;
     align-items: center;
     justify-content: center;
 }
@@ -810,3 +812,4 @@ ul,ol {
 		color: #00bba7;
 	}
 }
+          
