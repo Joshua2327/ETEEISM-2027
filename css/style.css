@@ -89,6 +89,7 @@ a:hover {
       background-color: #FFF;
 	  justify-content: center;
 	  align-items: center;
+	  margin-bottom: 0;
       color: white;
       text-decoration: none;
       border-radius: 5px;
@@ -97,6 +98,7 @@ a:hover {
 .download-btn:hover {
     background-color: #0056b3;
 	justify-content: center;
+	margin-bottom: 0;
 	align-items: center;
   	text-align: center;
     }
