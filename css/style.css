@@ -361,7 +361,7 @@ body {font-family: "Lato", sans-serif;}
   outline: none;
   text-align: left;
   cursor: pointer;
-  font-size: 25px;
+  font-size: 20px;
 }
 
 /* Change background color of buttons on hover */
@@ -382,8 +382,8 @@ body {font-family: "Lato", sans-serif;}
   background-color: #ffc8dd
   width: 100%;
   border-left: none;
-  height: 400px;
-  font-size: 25px;
+  height: 450px;
+  font-size: 20px;
   display: none;
 }
 
