@@ -83,25 +83,6 @@ a:hover {
 	/*--padding-bottom:26px;--*/
 	font-size:30px;
 }
- .download-btn {
-      text-align: center;
-	  padding: 15px 20px;
-      background-color: #FFF;
-	  justify-content: center;
-	  align-items: center;
-	  margin-bottom: 0;
-      color: white;
-      text-decoration: none;
-      border-radius: 5px;
-      font-weight: bold;
-    }
-.download-btn:hover {
-    background-color: #0056b3;
-	justify-content: center;
-	margin-bottom: 0;
-	align-items: center;
-  	text-align: center;
-    }
 .navbar-toggle:before {
 	background-image:url(../images/menu.png);
 	background-repeat:no-repeat;
