@@ -276,7 +276,7 @@ a.homebrowseitems:hover {
 }
 .ffbox {
     display: flex;
-    width: 80%;
+    width: 100%;
     max-width: 1000px;
     background-color: #fff;
     border: 3px solid #e4e4e9;
