@@ -274,6 +274,65 @@ a.homebrowseitems:hover {
 	color:#fff;
 	opacity: 0.8;
 }
+.ffbox {
+    display: flex;
+    width: 80%;
+    max-width: 1000px;
+    background-color: #fff;
+    border: 3px solid #e4e4e9;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border-radius: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center
+}
+
+.ffbox1 {
+    flex: 1;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.ffbox1 label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.ffbox1 textarea {
+    resize: vertical;
+}
+
+.ffbox1 {
+    margin-bottom: 10px;
+}
+
+.ffbox1 label {
+    margin-right: 20px;
+}
+
+.map-div {
+    flex: 1;
+    background-color: #eee;
+    
+}
+
+.map-div iframe {
+    border: 0;
+    padding: 80px;
+    align-items: center;
+    justify-content: center;
+}
+
+.gfg {
+    text-align: center;
+    color: red;
+}
+
+.map-div {
+    background-color: rgb(152, 178, 234);
+    
+}
 /*==============================================* SHOP *===============================================*/
 img {
 	max-width: 100%;
