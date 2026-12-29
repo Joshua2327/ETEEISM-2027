@@ -48,69 +48,74 @@
 </header>
 
 <!-- CONTENT =============================-->
-<section class="item content">
-<div class="container toparea">
-    <div class="underlined-title">
-        <div class="editContent">
-            <h1 class="text-center latestitems">Organising Committee</h1>
-        </div>
-    </div>
+<h2>Organising Committees</h2>
+<p></p>
 
-    <div class="row">
-        <div class="col-md-12">
-            <div class="productbox">
-                <div class="product-details text-left">
-
-                    <h3>Chief Patrons</h3>
-                    <ul>
-                        <li>Dr. J. Ramachandran, Chancellor, AMET</li>
-                        <li>Dr. Rajesh Ramachandren, President, AMET</li>
-                        <li>Mrs. Susheela Ramachandran, Managing Trustee, AMET</li>
-                        <li>Col. Dr. G. Thiruvasagam, Provost, AMET</li>
-                    </ul>
-
-                    <h3>Patron</h3>
-                    <ul>
-                        <li>Prof. Dr. V. Rajendran, Vice Chancellor, AMET</li>
-                    </ul>
-
-                    <h3>Organising Committee</h3>
-                    <ul>
-                        <li>Dr. Deepa Rajesh, Vice President (Academics), AMET</li>
-                        <li>Dr. V. Sangeetha Albin, Registrar (i/c), AMET</li>
-                        <li>Dr. T. Sasilatha, Principal, General Programs, AMET</li>
-                        <li>Dr. R. Muthezhilan, Dean - Research and Development, AMET</li>
-                    </ul>
-
-                    <h3>Convenor</h3>
-                    <p>Dr. P. Sivabalan, Professor &amp; Head, Dept. of NA &amp; OE, AMET</p>
-
-                    <h3>Conference Coordinator</h3>
-                    <p>Dr. R. Senthil kumar, Asso. Prof., Dept. of NA &amp; OE, AMET</p>
-
-                    <hr>
-
-                    <h2>Advisory Committee</h2>
-                    <ul>
-                        <li>Dr. Vijayakumar Rajagopalan, Professor, IIT Madras</li>
-                        <li>Dr. Sasikumar Mohan, Professor, VIT, Chennai</li>
-                        <li>Dr. K. Narendran, Asso. Professor, IIT Madras</li>
-                        <li>Dr. P. Sunny kumar, Asst. Professor, IIT Madras</li>
-                        <li>Dr. Aswathy K R, Assistant Prof, KMCT, Calicut</li>
-                        <li>Dr. Anupama Krishna, Assistant Prof, MBCET, Trivandrum</li>
-                        <li>Dr. Tom Eias, Marine Engineer, AECOM Dubai</li>
-                        <li>Ms. Hanna Susan Kora, Pipeline Engineer, TSI-bp P&amp;O Solutions, Pune</li>
-                        <li>Mr. Vishnu K, Coastal Engineer, WSP, Banglore</li>
-                        <li>Dr. S. Sherlin Prem Nishold, Design Manager Civil, Coastal Marine Construction &amp; Engineering Limited, Bangalore</li>
-                    </ul>
-
-                </div>
-            </div>
-        </div>
-    </div>
+<div class="tab">
+  <button class="tablinks" onmouseover="openCity(event, 'Chief')">Chief Patrons</button>
+  <button class="tablinks" onmouseover="openCity(event, 'Patron')">Patron</button>
+  <button class="tablinks" onmouseover="openCity(event, 'Committee')">Organising Committee</button>
+  <button class="tablinks" onmouseover="openCity(event, 'Convenor')">Convenor</button>
+  <button class="tablinks" onmouseover="openCity(event, 'Coordinator')">Conference Coordinator</button>
+  <button class="tablinks" onmouseover="openCity(event, 'Advisory')">Advisory Committee</button>
 </div>
-</section>
 
+<div id="Chief" class="tabcontent">
+  	<p>Dr. J. Ramachandran, Chancellor, AMET</p>
+   	<p>Dr. Rajesh Ramachandren, President, AMET</p>
+	<p>Mrs. Susheela Ramachandran, Managing Trustee, AMET</p>
+	<p>Col. Dr. G. Thiruvasagam, Provost, AMET</p>
+</div>
+
+<div id="Patron" class="tabcontent">
+  <p>Prof. Dr. V. Rajendran, Vice Chancellor, AMET</p> 
+</div>
+
+<div id="Committee" class="tabcontent">
+  	<p>Dr. Deepa Rajesh, Vice President (Academics), AMET</p>
+	<p>Dr. V. Sangeetha Albin, Registrar (i/c), AMET</p>
+	<p>Dr. T. Sasilatha, Principal, General Programs, AMET</p>
+	<p>Dr. R. Muthezhilan, Dean - Research and Development, AMET</p>
+</div>
+  
+<div id="Convenor" class="tabcontent">
+  	<p>Dr. P. Sivabalan, Professor & Head, Dept. of NA & OE, AMET</p>
+</div>
+
+<div id="Coordinator" class="tabcontent">
+  	<p>Dr. R. Senthil kumar, Asso. Prof., Dept. of NA & OE, AMET</p>
+</div>
+
+<div id="Advisory" class="tabcontent">
+  	<p>Dr. Vijayakumar Rajagopalan, Professor, IIT Madras</p>
+	<p>Dr. Sasikumar Mohan, Professor, VIT, Chennai</p>
+	<p>Dr. K. Narendran, Asso. Professor, IIT Madras</p>
+	<p>Dr. P. Sunny kumar, Asst. Professor, IIT Madras</p>
+	<p>Dr. Aswathy K R, Assistant Prof, KMCT, Calicut</p>
+	<p>Dr. Anupama Krishna, Assistant Prof, MBCET, Trivandrum</p>
+	<p>Dr. Tom Eias, Marine Engineer, AECOM Dubai</p>
+	<p>Ms. Hanna Susan Kora, Pipeline Engineer, TSI-bp P&O Solutions, Pune</p>
+	<p>Mr. Vishnu K, Coastal Engineer, WSP, Banglore</p>
+	<p>Dr. S. Sherlin Prem Nishold, Design Manager Civil, Coastal Marine Construction & Engineering Limited, Bangalore</p>
+</div>
+
+<div class="clearfix"></div>
+
+<script>
+function openCity(evt, cityName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(cityName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+</script>
 <!-- CALL TO ACTION =============================-->
 <section class="content-block" style="background-color:#00bba7;">
     <div class="row">
