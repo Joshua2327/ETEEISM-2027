@@ -361,7 +361,7 @@ body {font-family: "Lato", sans-serif;}
   outline: none;
   text-align: left;
   cursor: pointer;
-  font-size: 17px;
+  font-size: 30px;
 }
 
 /* Change background color of buttons on hover */
@@ -376,13 +376,14 @@ body {font-family: "Lato", sans-serif;}
 
 /* Style the tab content */
 .tabcontent {
-  float: center;
+  float: left;
   padding: 0px 20px;
   border: 1px solid #ccc;
   background-color: #ffc8dd
-  width: 200%;
+  width: 100%;
   border-left: none;
-  height: 392px;
+  height: 400px;
+  font-size: 30px;
   display: none;
 }
 
