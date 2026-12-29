@@ -87,7 +87,7 @@ a:hover {
       text-align: center;
 	  padding: 15px 20px;
       background-color: #FFF;
-	  margin-center:50px;
+	  justify-content: center;
       color: white;
       text-decoration: none;
       border-radius: 5px;
@@ -95,7 +95,7 @@ a:hover {
     }
 .download-btn:hover {
     background-color: #0056b3;
-	margin-bottom:60px;
+	justify-content: center;
   	text-align: center;
     }
 .navbar-toggle:before {
