@@ -93,9 +93,10 @@ a:hover {
       border-radius: 5px;
       font-weight: bold;
     }
-    .download-btn:hover {
-      background-color: #0056b3;
-  	  text-align: center;
+.download-btn:hover {
+    background-color: #0056b3;
+	margin-center:50px;
+  	text-align: center;
     }
 .navbar-toggle:before {
 	background-image:url(../images/menu.png);
