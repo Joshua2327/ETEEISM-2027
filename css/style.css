@@ -429,8 +429,8 @@ body {font-family: "Lato", sans-serif;}
 }
 span.num{
     background-color: #fee440;
-    height: 60%;
-    width: 60%;
+    height: 100%;
+    width: 100%;
     display: grid;
     place-items: center;
     font-weight: 600;
