@@ -405,7 +405,7 @@ body {font-family: "Lato", sans-serif;}
     gap: 10px;
     position: absolute;
     transform: translate(-50%,-50%);
-    top: 50%;
+    top: 225%;
     left: 50%;
 }
 .box{
@@ -428,7 +428,7 @@ body {font-family: "Lato", sans-serif;}
     left: 0;
 }
 span.num{
-    background-color: #202020;
+    background-color: #fee440;
     height: 100%;
     width: 100%;
     display: grid;
