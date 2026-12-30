@@ -405,7 +405,7 @@ body {font-family: "Lato", sans-serif;}
     gap: 10px;
     position: absolute;
     transform: translate(-50%,-50%);
-    top: 180%;
+    top: 100%;
     left: 50%;
 }
 .box{
