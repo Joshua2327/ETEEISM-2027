@@ -328,7 +328,7 @@ a.homebrowseitems:hover {
 
 .map-div iframe {
     border: 0;
-    padding: 2px;
+    padding: 0px;
     align-items: center;
     justify-content: center;
 }
